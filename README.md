@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**ZolotarevaLyubov/ZolotarevaLyubov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Liubov Zolotareva
 
-Here are some ideas to get you started:
+C++ developer · Qt6 · Swift
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+**[CPU](https://github.com/ZolotarevaLyubov/CPU)** — custom CPU emulator and assembler in C++: binary instruction set, addressing modes, fetch-decode-execute cycle built from scratch.
+
+**[dixel](https://github.com/ZolotarevaLyubov/dixel)** — desktop editor in Qt6/C++ combining Word-like text pages and Excel-like tables.
+
+**my_emu** — x86 assembly emulator/IDE for macOS, Swift + C++.
+
+---
+
+📫 lyubazolotareva6@gmail.com · [Telegram](https://t.me/zolotareva_liubov)
