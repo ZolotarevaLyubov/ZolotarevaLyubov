@@ -2,7 +2,7 @@
 
 # Liubov Zolotareva
 
-C++ developer · Qt6 · Swift
+C++ developer · Qt6 · 
 
 ## Projects
 
